@@ -1,0 +1,8 @@
+node_modules/
+output/
+.env
+
+# never commit credentials or wallet keypairs
+.makefun/credentials
+keypair*.json
+*.keypair.json
